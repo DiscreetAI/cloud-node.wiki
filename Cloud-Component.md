@@ -14,7 +14,7 @@ The Cloud Component main function is to coordinate training between the Library 
 - The Libraries use their API Key to discover and authenticate with their corresponding Cloud Node through Websokets. They communicate constantly through Websockets and HTTP over the course of a DML Session (e.g., the Cloud Node may notify (WS) the Libraries that a new round should start, the Libraries may download (HTTP) the new model from the Cloud Node, and then send the new weights (WS) to the Cloud Node once it's done training).
 
 ## Cloud Node
-Cloud Nodes are built using Python 3.6, Autobahn, and Flask. They are deployed upon the creation of a Repo through the Dashboard Component and mass updated on every new commit to the [dml-cloud-node repository in GitHub](https://github.com/DataAgora/cloud-node).
+Cloud Nodes are built using Python 3.6, Autobahn, and Flask. They are deployed upon the creation of a Repo through the Dashboard Component and mass updated on every new commit to the [cloud-node repository in GitHub](https://github.com/DataAgora/cloud-node).
 
 *Diagram coming soon.*
 
