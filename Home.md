@@ -1,3 +1,7 @@
 Welcome to the Cloud Node wiki!
 
-See the pane on the right to learn more.
+Pages:
+
+- [Cloud Component](https://github.com/DataAgora/cloud-node/wiki/Cloud-Component)
+
+- [Cloud Node Endpoints](https://github.com/DataAgora/cloud-node/wiki/Cloud-Node-Endpoints)
