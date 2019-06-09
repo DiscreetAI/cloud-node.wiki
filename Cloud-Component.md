@@ -16,10 +16,10 @@ The Cloud Component main function is to coordinate training between the Library 
 ## Cloud Node
 Cloud Nodes are built using Python 3.6, Autobahn, and Flask. They are deployed upon the creation of a Repo through the Dashboard Component and mass updated on every new commit to the [cloud-node repository in GitHub](https://github.com/DataAgora/cloud-node).
 
-*Diagram coming soon.*
+**At the moment, Cloud Nodes only support Keras models sent by Explora and can only work with Libraries that train using Tensorflow.js.**
 
 #### ENDPOINTS
-*See Cloud Node's Documentation.*
+[See Cloud Node's Endpoints Docs.](https://github.com/DataAgora/cloud-node/wiki/Cloud-Node-Endpoints)
 
 #### HOSTING
 Each Cloud Node is deployed programmatically by the [Dashboard API](https://github.com/DataAgora/dashboard-api/wiki), through AWS Elastic Beanstalk, in the *us-west-1* region, under the *cloud-node* application, and into a new environment titled by the Repo ID that was just created. The URL to a Cloud Node then becomes `<repo_id>.au4c4pd2ch.us-west-1.elasticbeanstalk.com`.
